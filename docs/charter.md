@@ -1,6 +1,8 @@
 # Charter
 
-The knowledge commons is a living document of our collective conversation about what is known, what is contested, and what remains unresolved.
+**Common Knowledge** (working name) is a living document of our collective conversation about what is known, what is contested, and what remains unresolved.
+
+The name is deliberate. "Common knowledge" colloquially means agreed facts; this system refuses to produce those. What it makes common is the *structure of engagement* — the record of how a claim was pressure-tested, what held, what dissented, and what would move the resolution. The tension in the name is the argument: this is built for all of us, not as an oracle but as shared infrastructure for disagreeing well. The name is accepted as a working title and, like everything else here, is itself revisable through the commons' own process.
 
 It is **opinionated.** It has stances on how evidence is handled, how expertise is weighted, and how dissent is preserved. Claims of neutrality would be lies.
 
@@ -14,7 +16,7 @@ The detailed design in the other docs implements what is stated here.
 
 ## Purpose
 
-The knowledge commons exists to serve three linked functions, in this order of priority:
+Common Knowledge exists to serve three linked functions, in this order of priority:
 
 1. **Heardness.** Every participant who brings a claim or concern in good faith is guaranteed structured engagement. Their argument is decomposed fairly, their stake is recorded, their transcript is preserved. Being heard is not conditional on being articulate, credentialed, or correct.
 

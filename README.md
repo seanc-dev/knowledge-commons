@@ -1,6 +1,6 @@
-# knowledge-commons
+# Common Knowledge
 
-An open-source, LLM-maintained public claim-graph intended as bedrock epistemic infrastructure.
+An open-source, LLM-maintained public claim-graph intended as bedrock epistemic infrastructure. *Common Knowledge* is the working name; see [docs/charter.md](docs/charter.md) for rationale. Repository slug `knowledge-commons` is preserved for now.
 
 Claims, confidence, dissent, scope conditions, and **outcomes-under-rigorous-engagement** (transcripts of attempted refutations and what moved / didn't) are all first-class objects. Downstream applications (agent-mediated democracy, representative "twins," voter-side probing agents) sit on top.
 

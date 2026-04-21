@@ -41,6 +41,8 @@ This doc defines the states, transitions, and actor responsibilities for a propo
 
 Re-engagement is always available on any claim in an accepted-family or lapsed-accepted state. It creates a new engagement on the existing claim, not a new candidate.
 
+**Auto-bounce on process-failure contest protocol.** If an arbiter quorum cannot produce a valid contest protocol (see [engagement-protocol.md](engagement-protocol.md)) — i.e., neither a directly specified protocol nor a frontier-underdetermined meta-protocol — the claim does not enter a resolved state. It bounces to either re-decomposition (if the claim is under-specified) or re-arbitration with a larger quorum (if the arbitration was inadequate). This is a structural check, not a discretionary one.
+
 ---
 
 ## Submission
@@ -79,6 +81,12 @@ Any user-side agent acting for any human can challenge a `candidate` or an `acce
 - **challenge-decomposition** — the decomposition agent's output (evidence tree, stake declaration, metadata) dropped or mischaracterised material the submitter or a third party considers significant. Must identify the specific dropped or mischaracterised element concretely; vague objections are dismissed.
 
 Issuing a challenge commits the challenger to **participate in the engagement** to defend the challenge. Unresponsive challengers cause the challenge to be dismissed without triggering full engagement.
+
+### Contest-protocol-grounded challenges
+
+A challenge that cites the target claim's **contest protocol** directly — "the protocol specified that evidence of type X at quality Y would move the resolution; I am submitting X at Y" — carries automatic prima-facie validity. This bypasses the general prima-facie check and proceeds to full engagement. The frivolous-challenge penalty also does not apply to contest-protocol-grounded challenges that honestly attempt the specified evidence, even if the arbitration ultimately concludes the evidence did not meet the specified threshold.
+
+This is the intended mechanism by which resolutions remain genuinely contestable without creating a DoS surface: the protocol author (the original arbiter quorum) pre-commits to what would legitimately re-open the claim.
 
 ### Challenge rate-limiting and filibuster defence
 
@@ -129,11 +137,13 @@ The quorum's job is to produce a single resolution of one of the L6 types. Diver
 
 When engagement concludes:
 
-1. Arbiter quorum produces a resolution of an L6 type.
+1. Arbiter quorum produces a resolution of an L6 type, accompanied by a non-empty contest protocol.
 2. The **engagement transcript** is written as a first-class node linked to the claim (and to related claims if the resolution is fork or supersession).
-3. The claim moves to its resolved state.
+3. The claim moves to its resolved state, carrying the contest protocol as first-class metadata.
 4. Confidence dimensions (L5) are updated to reflect the resolution — e.g., a claim accepted after vigorous engagement gets a higher contestedness-resolved value than a lapsed-accepted claim.
-5. Re-engagement remains available; the resolved state is not permanent truth, it is the current best state of engagement.
+5. Re-engagement remains available; the resolved state is not permanent truth, it is the current best state of engagement. The contest protocol tells future challengers what would legitimately re-open it.
+
+If the quorum fails to produce a valid contest protocol, the resolution handoff does not occur; the claim returns to re-decomposition or re-arbitration per the auto-bounce rule above.
 
 ---
 

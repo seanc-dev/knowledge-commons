@@ -56,6 +56,7 @@ Engagement is split into two distinct stages with strict context isolation betwe
 
 **Outputs:**
 - Resolution of one of the L6 types (accepted / rejected / forked / scope-narrowed-and-accepted / accepted-with-minority-report / unresolved-needs-more-evidence)
+- **Contest protocol** (see below) — always present, always non-empty
 - Structured receipt (see below)
 - Transcript as first-class node (L4)
 
@@ -90,17 +91,47 @@ Arbiters may add additional explicit assertions where relevant (e.g., "this reso
 
 ---
 
+## Contest protocol (required arbitration output)
+
+Every resolution carries a **contest protocol**: a structured statement of what would move the resolution, authored by the arbiter quorum. The contest protocol is a first-class artefact that travels with the claim.
+
+**Always non-empty.** "No contest protocol uncovered" is not a valid output. Every claim in the commons — including T1 — remains contestable; what makes a claim T1 is how unlikely successful contestation is, not that contestation is impossible. Truth would admit of untouchable claims; knowledge is accretive, and the refusal-to-produce-verdicts commitment is inconsistent with a "nothing would move this" escape hatch.
+
+### Three valid forms
+
+1. **Specified.** Arbiters identify concrete evidence, methods, or observations that would move the resolution. Most common case. Example for an `accepted-with-minority-report`: "The minority position would move to accepted if evidence of [specific type] at [specified quality threshold] were produced; the majority position would move to rejected if [specified counter-observation] were demonstrated."
+
+2. **Frontier-underdetermined** (a meta-protocol). Arbiters honestly report that the measurement apparatus, operational definitions, or conceptual framework required to diagnose the claim do not currently exist in the field. The protocol specifies **what would need to exist for a direct protocol to become specifiable.** Example: "This claim cannot currently carry a direct contest protocol because [operational definition X] is not established in the field. Contest this resolution by demonstrating that [X has been operationalised] or [measurement Y has become available]." This preserves contestability at the meta-level and gives future challengers a legitimate re-engagement path when the field advances.
+
+3. **Process-failure: not a valid output.** If arbiters cannot produce either (1) or (2), this signals that the claim is under-specified (bounce to re-decomposition), the arbitration was inadequate (bounce to re-arbitration, typically with a larger quorum), or the claim is not well-formed enough to be in the graph at all. The lifecycle treats this as an auto-bounce condition rather than a terminal resolution.
+
+### Guardrails against lazy use of frontier-underdetermined
+
+Because form (2) could become a copout, it carries discipline:
+
+- Requires explicit reasoning about *why* a direct protocol cannot be specified.
+- Requires the meta-protocol to be concrete — "something, someday" is insufficient.
+- Use of frontier-underdetermined is itself a queryable signal; patterns of over-use by particular arbiters is an audit signal for re-certification.
+- "Frontier-underdetermined" on a claim where comparable claims in adjacent domains do carry direct protocols is prima-facie suspect and triggers scrutiny.
+
+### Interaction with re-engagement
+
+A contest protocol is prima-facie grounds for re-engagement: a challenger who can point to "the protocol specified that X would move the resolution; I am submitting X" has demonstrated legitimate grounds at a lower bar than open-ended re-engagement. This sharpens the frivolous-challenge vs. legitimate-challenge distinction in [candidate-lifecycle.md](candidate-lifecycle.md).
+
+---
+
 ## Structured receipt format (minimum)
 
 Every resolution produces a receipt containing:
 
 - **Resolution type** (one of L6)
+- **Contest protocol** (always non-empty; form 1 or form 2 per above)
 - **Evidence tree nodes cited** with weight assigned to each
 - **Stake declarations noted** (how they influenced engagement-handling, explicitly *not* resolution)
 - **Anti-pattern assertions** (the named list above, each explicitly ruled out)
 - **Reasoning chain** from evidence to resolution (not free-form explanation; structured)
 - **Dissent record** if applicable (if resolution is accepted-with-minority-report, the minority position is fully preserved with its own reasoning chain)
-- **Re-engagement conditions** (what new evidence would reopen this; what changes in scope or tier would trigger re-evaluation)
+- **Re-engagement conditions** (the contest protocol is the primary source of these; scope/tier triggers supplement it)
 
 Receipts are queryable. A future participant can ask "show me resolutions where the credential-authority-reliance assertion was later overturned under audit" and learn about arbiter failure patterns over time.
 
@@ -139,6 +170,7 @@ These the protocol holds fixed regardless of how L9 evolves:
 - The two-stage architecture (decomposition then arbitration, with context isolation).
 - Anti-patterns are asserted in every receipt.
 - Minority reports are preserved when substantial dissent exists.
+- Contest protocol is always present and always non-empty; "no protocol uncovered" is not a valid output.
 - Receipts are queryable and structured.
 - Arbiters cannot have been parties to the underlying claim.
 - Quorums span multiple certified providers.

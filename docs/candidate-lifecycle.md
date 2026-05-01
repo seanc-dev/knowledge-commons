@@ -90,12 +90,17 @@ This is the intended mechanism by which resolutions remain genuinely contestable
 
 ### Challenge rate-limiting and filibuster defence
 
-Challenges are rate-limited like submissions (L3) but with different parameters. The mitigations stack:
+Challenges are rate-limited like submissions (L3) but with different parameters. Defence is **layered**, with each layer inspecting different signal:
 
-- **Per-party-per-claim rate limit.** A single party can raise at most N challenges of a given type on a given claim within a window.
-- **Frivolous-challenge penalty.** A challenger whose challenges are repeatedly resolved against with weak argumentation incurs a rising cost / cooldown — prevents DoS-via-challenge without pricing out legitimate skeptics.
-- **Prima-facie check before engagement.** A cheap lightweight check filters challenges before they trigger full arbiter engagement. A challenge must at minimum identify a specific target element and a specific objection type.
-- **Filibuster-detection pattern-match.** If a single party (or a small coordinated group) raises multiple distinct challenge types against the same claim in rapid succession, and each is weak on prima-facie inspection, the pattern is flagged and an escalating cooldown applies. Legitimate multi-angle challenges from distinct parties are not affected.
+1. **User-side advocate gating** (primary). User-side advocacy agents under L10 plus the bulk distribution of good-faith user-side models filter most weak challenges before they reach the commons. Relieves chilling effects enough that downstream layers can be tuned more strictly than would otherwise be acceptable to L10 commitments.
+2. **Commons-side prima-facie check.** A cheap lightweight check filters challenges before they trigger full arbiter engagement. A challenge must at minimum identify a specific target element and a specific objection type. **This layer's design requires periodic adversarial tuning** — fine-tuning attacks (challenges crafted to pass advocate gating but lacking substance) are caught here, not at layer 1. The design and tuning of layer 2 is L9-relevant.
+3. **Per-party-per-claim rate limit.** A single party can raise at most N challenges of a given type on a given claim within a window.
+4. **Frivolous-challenge penalty curve.** A challenger whose challenges are repeatedly resolved against with weak argumentation incurs a rising cost / cooldown.
+5. **Filibuster-detection pattern-match.** If a single party (or a small coordinated group) raises multiple distinct challenge types against the same claim in rapid succession, and each is weak on prima-facie inspection, the pattern is flagged and an escalating cooldown applies. Legitimate multi-angle challenges from distinct parties are not affected.
+
+**Guiding principle: defence inspects what enters the commons, not what produced it.** Any DoS defence that relies on controlling the user's tooling will be brittle and drift toward gatekeeping. Restricting users to a pre-vetted list of models would compromise L2 (user-side compute is the user's own choice) in exchange for marginal additional defence; the trade is rejected. Layer 1 leverages the bulk distribution of good-faith user-side models without restricting it. Layers 2–5 inspect challenge content and behaviour patterns, which is robust against fine-tuning attacks aimed at layer 1.
+
+**Heardness is in tension with the penalty curve and the prima-facie check, and the tension is named here so future tuning recognises it.** The penalty curve is the place where heardness ↔ DoS defence is most directly traded off; tuning steeper trades against L10 commitments. **Symmetric advocacy support for challenge construction (L10)** partially relieves this tension because inarticulate challengers reach the prima-facie threshold with help, but does not dissolve it. Frivolous-challenge penalty curves should be tuned with this tension surfaced, not hidden — the tradeoff is recorded as a first-class concern, not pushed into operational discretion.
 
 These mitigations are especially important for `challenge-decomposition`, which is structurally more open-ended than the others and therefore more abusable.
 

@@ -29,9 +29,11 @@ Format per entry:
 **Residual.** Non-zero. Blind spots that no one has articulated cannot be challenged. Someone has to notice and name a category-level bias before it can be submitted as a claim. This is the time-lag-plus-articulation problem, and it is a limit of every epistemic system (including scientific communities), not a design failure specific to this one. The commons cannot do better than "make contestation structurally possible at every level, including the meta-level" and accept that unarticulated blind spots persist until someone articulates them.
 
 **Mitigation.**
-- L9 certification explicitly requires arbiter-composition diversity including models not over-exposed to the commons' own corpus.
-- Periodic adversarial audits of decomposition style are an L9-framework responsibility (to be specified in the L9 design doc).
+- L9 certification explicitly requires arbiter-composition diversity including models not over-exposed to the commons' own corpus. (Necessary; passive — degrades over time as more models train on more public data, so cannot be the whole answer.)
+- **Active adversarial probing on a specified cadence.** Probes are designed and executed by parties with no exposure to the commons' decomposition corpus, with cadence and independence requirements specified by the L9 framework rather than left as "periodic." Probe results are first-class claims in the commons, contestable through standard machinery. The probe regime is the same one named in L13 (independent framework-drift probes) — one regime, two structural roles.
+- **Distributed external probers** — independent researchers, civic-tech contributors, sceptics from adjacent communities — are explicitly part of probe staffing alongside certified institutions. Making the audit surface broadly participable serves the heardness commitment by giving sceptics structural standing.
 - Meta-level claims about systematic bias in decomposition are expected to arise and should be handled with the same machinery as any other contested claim — no special carveout.
+- **L13 (bootstrap provisionality)** addresses the residual from a different angle: bootstrap-era decomposition style is provisionally treated, with scheduled re-engagement of a sampled fraction of bootstrap-era resolutions when steady state begins. Drift detected by this process is itself signal, raised as first-class claims.
 
 ---
 

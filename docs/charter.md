@@ -16,6 +16,8 @@ The detailed design in the other docs implements what is stated here.
 
 ## Purpose
 
+Common Knowledge exists because the experience exists. Most adults can recall a conversation about something true and material to their life where they were structurally outranked — by credential, by articulacy, by institutional position, by the rhetorical conventions of who-gets-listened-to — and the substance of what they were saying went unheard regardless of whether they were right. The commons is infrastructure for that experience to land somewhere that holds it on substance. The personal and the civic are continuous: the civic-epistemic deficit is the lived experience aggregated to scale.
+
 Common Knowledge exists to serve three linked functions, in this order of priority:
 
 1. **Heardness.** Every participant who brings a claim or concern in good faith is guaranteed structured engagement. Their argument is decomposed fairly, their stake is recorded, their transcript is preserved. Being heard is not conditional on being articulate, credentialed, or correct.
@@ -55,12 +57,25 @@ These are things the commons structurally commits to, enforceable by the locks i
 
 ---
 
+## Bootstrap governance
+
+Common Knowledge is currently in design and bootstrap phase, led by a small founding team with a single project lead (currently Sean Cassidy) operating under a real bandwidth constraint. This is named publicly because civic-bedrock infrastructure cannot afford either silence about its current governance or overconfidence about its capacity.
+
+The structural commitments around bootstrap are locked in [foundations.md](foundations.md) L13–L14, not deferred to good intentions:
+
+- **L13** — bootstrap is structurally distinguishable; v1 artefacts are provisionally treated; named excavation mechanisms (bootstrap-era markers, scheduled re-engagement of sampled bootstrap resolutions, independent framework-drift probes) activate as the commons matures.
+- **L14** — leadership transition is publicly conditioned and time-boxed; the lead's role evolves through three named states; conditions for transition are set with peer-reviewer standing rather than by the lead alone; recruitment criteria are published in advance; bidirectional review standing is made easy and low-cost to invoke.
+
+Underpromise-and-deliver is structurally safer than overpromise-and-slip in this space; slippage leaves vacuums other actors fill. The bandwidth constraint is named here so the right kind of help can find its way in. Collaborators who see a constrained founder respond differently than ones who see false confidence.
+
+---
+
 ## What success looks like
 
 - A participant who brings a concern and is ultimately disagreed with can read the engagement transcript and say "I was heard. The disagreement is recorded faithfully. I know what would change the resolution if evidence shifts."
 - A claim that survives engagement carries visible legibility: what was considered, what was weighted, what dissent was preserved, what scope applies.
 - The populations currently excluded from civic epistemic life by articulacy, credential, or resource are not excluded here.
-- Public discourse on specific contested topics becomes less repeated-from-zero and more accretive: the engagement record compounds instead of being archived.
+- Public discourse on specific contested topics becomes less repeated-from-zero and more accretive: every resolution carries a contest protocol that names what would re-open it, so re-engagement starts from the structured pre-commitment of the previous arbitration rather than from zero. Contest protocols are what make the engagement record genuinely re-engageable, not merely preserved.
 
 ## What failure looks like
 

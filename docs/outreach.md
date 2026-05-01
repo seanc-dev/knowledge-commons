@@ -54,7 +54,12 @@ This doc is the log of intended outreach: who, why, what we're asking for, when,
 
 **Timing.** After Underlay conversation has happened (or confirmed not-happening), so we can characterise our learning from both. Targeted question for Tang's circle: how do they read our position relative to theirs?
 
-**Draft notes.** Lead with specific acknowledgement of the 2023 democratic-inputs work (not generic "your work on vTaiwan"). Be explicit that we are proposing infrastructure adjacent to but distinct from Pol.is-based deliberation, and name the distinction: persistent public claim-graph with first-class dissent preservation, not termination in policy documents. Ask: "is this adjacent, competitive, or complementary from your reading?" Signed by Sean.
+**Draft notes.** Lead with specific acknowledgement of the 2023 democratic-inputs work (not generic "your work on vTaiwan"). Frame as the next iteration on problems Tang's circle has encountered, not as competing or replacement infrastructure — the commons builds on what they learned and credits that explicitly. Two specific commitments to lead with as the distinguishing claims relative to the vTaiwan / Pol.is precedent:
+
+- **L7 (experience-narrative over credential-authority)** addresses the digital-divide critique of vTaiwan, where less digitally-comfortable participants felt marginalised in consultations that resolved against their interests. Common Knowledge's commitment to symmetric advocacy support (L10) and narrative-form argument is the structural answer to that critique.
+- **Multi-dimensional L5 confidence + L6 dissent-as-first-class resolution types** address the binary-clustering tendency in Pol.is that obscures nuance in contested topics. Common Knowledge's refusal to collapse contested topics into single positions, and its explicit `accepted-with-minority-report` resolution type, are the structural answers.
+
+The framing is: "we built on what you learned, here is where we landed, where would you push." Lighter ask than positioning-debate, and the more accurate framing. Ask: "is this adjacent, competitive, or complementary from your reading?" Signed by Sean.
 
 ---
 

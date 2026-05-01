@@ -4,6 +4,8 @@ An open-source, LLM-maintained public claim-graph intended as bedrock epistemic 
 
 Claims, confidence, dissent, scope conditions, and **outcomes-under-rigorous-engagement** (transcripts of attempted refutations and what moved / didn't) are all first-class objects. Downstream applications (agent-mediated democracy, representative "twins," voter-side probing agents) sit on top.
 
+**Current state.** Design and bootstrap phase; single project lead (Sean Cassidy) under a real bandwidth constraint; no code yet. Bootstrap governance is committed structurally in [docs/foundations.md](docs/foundations.md) L13–L14: bootstrap-era artefacts are provisionally treated with named excavation mechanisms; leadership transition is publicly conditioned with peer-reviewer standing; recruitment criteria are published in advance. Collaborators welcome — particularly those whose disagreement with the design will be substantive.
+
 This repo starts at product-shape, not architecture. Read in order:
 
 1. [docs/charter.md](docs/charter.md) — purpose, non-goals, commitments, success and failure criteria. The "why" everything else implements.

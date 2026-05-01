@@ -121,18 +121,19 @@ Certification is continuous (ongoing red-teaming), not one-shot. De-certificatio
 
 ---
 
-## L10. Advocacy support is available so heardness does not require articulacy
+## L10. Advocacy support is available so heardness does not require articulacy — symmetrically across submission and challenge
 
-Without structural advocacy support, the commons favours the articulate, educated, and resourced — encoding the exact inequality it is designed to fix. The commitment to heardness (see charter) only functions if participants who cannot effectively construct a claim on their own can still be heard.
+Without structural advocacy support, the commons favours the articulate, educated, and resourced — encoding the exact inequality it is designed to fix. The commitment to heardness (see charter) only functions if participants who cannot effectively construct a claim *or a structured challenge* on their own can still be heard.
 
 Concretely:
 
 - **Lightweight prima-facie admission check** on raw submissions: is there a claim-shape the system can engage with? Errs strongly toward admission; not gatekeeping fringe views.
 - **Commons-funded advocacy agents** assigned on request to participants who indicate they need support. User-side under L1 rules, but funded from the commons-side pool rather than by the individual.
-- **Advocacy agents are separately certified** from arbiters and decomposition agents. Their skill is constructing the best version of a claim (including evidence-tree shaping and stake-declaration elicitation), not fair-minded arbitration or faithful decomposition.
+- **Symmetry across submission and challenge.** Advocacy support is available on the same terms to participants constructing structured challenges as to participants constructing claims. Without this symmetry, heardness quietly favours proposers (who arrive with claims they want made) over challengers (who arrive with concerns about claims already in the graph). Particularly load-bearing because contest-protocol-grounded challenges (see [candidate-lifecycle.md](candidate-lifecycle.md)) carry automatic prima-facie validity but are most accessible to sophisticated challengers — the inarticulate challenger needs advocacy to access the carveout.
+- **Advocacy agents are separately certified** from arbiters and decomposition agents. Their skill is constructing the best version of a claim *or challenge* (including evidence-tree shaping and stake-declaration elicitation), not fair-minded arbitration or faithful decomposition.
 - **The user ratifies key steps** — advocacy agents do not act unilaterally on the user's behalf in ways the user has not approved.
 
-**Why:** a commons that requires articulacy to be heard is not actually honouring heardness. This is the societal-alignment lock as much as a procedural one.
+**Why:** a commons that requires articulacy to be heard is not actually honouring heardness. Asymmetry between submission-side and challenge-side advocacy would tilt the commons toward the people who already arrive with claims, against the people who arrive with concerns. This is the societal-alignment lock as much as a procedural one.
 
 ---
 
@@ -149,6 +150,48 @@ Open-sourcing the code is necessary but not sufficient. The real political fight
 A T1 claim and a T4 claim that touch the same topic remain separate nodes with explicit edges. The system will not output a single "verdict" on a topic that mixes tiers — it shows you the tier breakdown.
 
 **Why:** this is where most ambitious truth-projects die. They either overclaim (and get gamed) or hedge everything (and become useless). "Knowing which tier a question belongs in" is the credibility unlock.
+
+---
+
+## L13. Bootstrap is structurally distinguishable and provisionally treated
+
+The bootstrap period is structurally distinguishable from steady state. V1 resolutions, framework decisions, and recruitment choices are treated as provisional during this window, with named mechanisms for excavating their biases that activate as the commons matures. Provisionality is a first-class fact, not an apology.
+
+**Mechanisms** (the lock commits to having mechanisms of this shape; specifics are open for refinement and themselves first-class claims in the commons):
+
+- **Bootstrap-era marker on every arbitration resolved during v1.** A temporal/contextual fact, not a quality flag. Once steady state begins, bootstrap-era resolutions do not get the same re-engagement protection that steady-state resolutions do; the marker is prima-facie grounds for re-engagement at a lower bar. The marker is permanent record of when a resolution was made; it does not degrade quality once steady-state validation has confirmed a resolution holds.
+- **Scheduled re-engagement cadence for a sampled fraction of bootstrap-era resolutions, triggered automatically when steady state begins.** Drift detected by this process is itself signal. Sampling strategy (random, stratified by domain/tier/contestedness) is open for design; the commitment to having a sampled re-engagement regime is the lock.
+- **Independent framework-drift probes running during bootstrap and continuing after.** Staffed by parties not party to bootstrap arbitration. Probes **audit** L9 (the certification framework); they do not replace it. Findings are first-class claims in the commons. Probe staffing explicitly includes distributed external participants — independent researchers, civic-tech contributors, sceptics from adjacent communities — alongside certified institutions. Making the audit surface broadly participable serves the heardness commitment by giving sceptics structural standing.
+
+**Why this works.** L13 closes a leverage point that exists when bootstrap quality is uncertain: if provisionality and excavation mechanisms are committed structurally, "the v1 framework was shaped by the lead's biases" stops being a capture-relevant attack, because the mechanism for excavating those biases is already running on a schedule. The deeper structural answer to first-bias-becomes-structural is not "trust the lead" but "commit to the excavation regime publicly and run it on time."
+
+**Connects to:** L9 (probes audit certification framework), L14 (excavating bootstrap-era artefacts is paired with exiting bootstrap-era governance), and concerns-and-counters #1 (closed-loop residual is partly what L13 addresses structurally).
+
+---
+
+## L14. Bootstrap governance is publicly committed, peer-reviewed, and time-boxed
+
+The project lead's role in the bootstrap window is structurally distinct from steady-state and evolves through named states on publicly committed conditions. As the lead's contribution shifts from singular arbitration toward creative-judgment, recruitment, and review, the threat surface relocates from "lead's biases enter individual resolutions" to "lead's patterns shape the substrate within which arbitration happens" — a more structurally consequential layer, not less, because framework drift is subtler than arbitration-pattern drift. Bootstrap governance commits to mechanisms that hold the lead accountable through the transition, not on the lead's good faith.
+
+**Three states of lead's role:**
+
+1. **Creative-judgment lead with multi-arbiter v1 reviewed by lead.** Bootstrap entry state. Lead recruits v1 arbiters, contributes creative-judgment to framework decisions, and reviews v1 arbitrations.
+2. **Reviewer-without-veto.** Lead's role narrows to non-binding review and continued framework input. Peer reviewers and arbiters can override lead's reviews.
+3. **Peer-among-peers.** Lead operates under the same standing as any other framework-contributing peer. Bootstrap window is closed.
+
+**Mechanisms:**
+
+- **Public, committed conditions for state transitions.** Composite: time-bound + commons-state-bound + peer-reviewer assessment. The specifics are open for design; the commitment to publish conditions in advance is the lock.
+- **Conditions are not set by lead alone.** Peer reviewers have standing on the timeline, and "still in bootstrap" is itself a contestable claim in the commons. This is the structural check on the lead extending the window indefinitely. The maxim is structural: if the timeline feels comfortable to the lead, it is too long — operationally meaningful only because standing-to-challenge sits with parties other than the lead.
+- **Public recruitment criteria for v1 arbiters, published before recruitment begins.** Criteria specifically address epistemic-homogeneity risk: aim for arbiters whose disagreements with the lead are productive, not only whose alignments are. Recruitment criteria are themselves first-class claims, contestable through standard machinery.
+- **V1 arbiter identities and recruitment paths publicly documented.**
+- **Peer reviewers named publicly as part of the bootstrap commitment.** Drawn from varied backgrounds so disagreements with the lead are substantive, not stylistic. Formal standing to call out pattern drift in lead's framework decisions, recruitment choices, and review behaviour. Peer-review of framework-layer decisions is harder than reviewing arbitrations because framework drift is subtler — the surface is explicitly designed for this.
+- **Bidirectional review standing, made easy and low-cost to invoke.** Arbiters can flag lead's reviews as pattern-drift in lead, with formal standing equivalent to lead's standing on their reviews. Bidirectional flagging must be made easy and low-cost to invoke, not nominally available — soft-authority pressure dominates if invocation has friction. The mechanism is designed for invocation, not against it.
+- **Bandwidth honestly disclosed.** Lead's available bandwidth shapes what can be held in the bootstrap window; underpromise-and-deliver is structurally safer than overpromise-and-slip. Slippage in civic-bedrock infrastructure leaves vacuums other actors fill. Naming the constraint publicly invites the right kind of help.
+
+**Why this works.** Lead's role is most structurally consequential when its drift is hardest to detect — at the framework, recruitment, and review layers. The mechanisms above match the threat: peer-reviewers with substantive disagreement, bidirectional standing made easy to invoke, recruitment criteria published in advance, transition conditions not set by lead alone. Bootstrap is named as bootstrap, and exited on conditions other people have standing to assert.
+
+**Connects to:** L13 (excavating bootstrap-era artefacts is paired with exiting bootstrap-era governance), L9 (peer reviewers and v1 arbiters draw from a related but not identical pool to L9 certification), L10 (advocacy support extends to peer-reviewers' constructions of pattern-drift challenges if needed).
 
 ---
 
